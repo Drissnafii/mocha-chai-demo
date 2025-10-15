@@ -1,0 +1,19 @@
+{
+  "name": "mocha-chai-demo",
+  "version": "1.0.0",
+  "description": "Demo project for unit testing with Mocha and Chai",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "mocha 'test/**/*.test.js'",
+    "test:watch": "mocha 'test/**/*.test.js' --watch",
+    "test:verbose": "mocha 'test/**/*.test.js' --reporter spec"
+  },
+  "keywords": ["mocha", "chai", "testing", "unit-test"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "mocha": "^10.7.3",
+    "chai": "^4.5.0"
+  }
+}
